@@ -1,0 +1,62 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Flowgorithm 6767676767"/>
+        <attribute name="authors" value="User"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-19 04:11:58 "/>
+        <attribute name="created" value="VXNlcjtERVNLVE9QLUtHMElVVjI7MjAyNi0xMi0xOTsiMDM6MzQ6MjggIjsyNjg0"/>
+        <attribute name="edited" value="VXNlcjtERVNLVE9QLUtHMElVVjI7MjAyNi0xMi0xOTsiMDQ6MTE6NTggIjsxOzI3OTE="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="son1" type="Real" array="False" size=""/>
+            <declare name="Amal" type="String" array="False" size=""/>
+            <declare name="son2" type="Integer" array="False" size=""/>
+            <declare name="natija" type="Real" array="False" size=""/>
+            <output expression="&quot;Birinshi sandi kiritin&quot;" newline="True"/>
+            <input variable="son1"/>
+            <output expression="&quot;Amalni kiritin&quot;" newline="True"/>
+            <input variable="Amal"/>
+            <output expression="&quot;Ikkinchi son&quot;" newline="True"/>
+            <input variable="son2"/>
+            <if expression="Amal == &quot;+&quot;">
+                <then>
+                    <output expression="son1 + son2" newline="True"/>
+                </then>
+                <else>
+                    <if expression="Amal == &quot;*&quot;">
+                        <then>
+                            <output expression="son1 * son2" newline="True"/>
+                        </then>
+                        <else>
+                            <if expression="Amal == &quot;-&quot;">
+                                <then>
+                                    <output expression="son1 - son2" newline="True"/>
+                                </then>
+                                <else>
+                                    <if expression="Amal == &quot;/&quot;">
+                                        <then>
+                                            <if expression="son2 == 0">
+                                                <then>
+                                                    <output expression="&quot;0 ga bolib bolmaydi&quot;" newline="True"/>
+                                                </then>
+                                                <else>
+                                                    <output expression="son1 / son2" newline="True"/>
+                                                </else>
+                                            </if>
+                                        </then>
+                                        <else>
+                                            <output expression="&quot;bizda unaqa belgi yoq&quot;" newline="True"/>
+                                        </else>
+                                    </if>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
